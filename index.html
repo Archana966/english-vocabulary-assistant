@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VocabNest | English Vocabulary Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>English Vocabulary Assistant</h1>
+        <p>Learn new words. Improve your English.</p>
+    </header>
+
+    <main>
+
+        <!-- WORD SEARCH -->
+        <section class="search-section">
+            <h2>Explore English Words</h2>
+
+            <input
+                type="text"
+                id="wordInput"
+                placeholder="Enter an English word..."
+            >
+
+            <button id="searchBtn">Search Word</button>
+        </section>
+
+        <!-- WORD DETAILS -->
+        <section class="result-section">
+            <h2>Word Details</h2>
+
+            <div id="result">
+                <p>Your word details will appear here.</p>
+            </div>
+        </section>
+
+        <!-- DAILY VOCABULARY -->
+        <section class="daily-vocabulary-section">
+
+            <h2>Daily Vocabulary</h2>
+
+            <p>Learn five new English words every day!</p>
+
+            <div id="dailyWords">
+                <p>Loading your daily vocabulary...</p>
+            </div>
+
+        </section>
+
+<!-- FAVOURITE WORDS -->
+<section class="favourites-section">
+
+    <h2>⭐ My Favourite Words</h2>
+
+    <p>Your saved vocabulary words.</p>
+
+    <div id="favouriteWords">
+        <p>No favourite words saved yet.</p>
+    </div>
+
+</section>
+
+
+        <!-- VOCABULARY QUIZ -->
+        <section class="quiz-section">
+
+            <h2>Vocabulary Quiz</h2>
+
+            <p id="quizStatus">
+                Test your vocabulary skills!
+            </p>
+
+            <p id="quizWord">
+                Click Start to begin!
+            </p>
+
+            <p id="quizQuestion"></p>
+
+            <div id="quizOptions"></div>
+
+            <p id="quizFeedback"></p>
+
+            <p id="quizScore">Score: 0</p>
+
+            <button id="startQuizBtn">
+                Start Quiz
+            </button>
+
+            <button id="nextQuizBtn" style="display:none;">
+                Next Question
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 VocabNest | Learn a word every day!</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+
+/* Basic page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #333;
+}
+
+/* Header design */
+header {
+    background: #263b80;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main section */
+main {
+    width: 85%;
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+/* Search section */
+.search-section {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.search-section h2 {
+    margin-bottom: 20px;
+    color: #263b80;
+}
+
+/* Input box */
+input {
+    width: 70%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #263b80;
+}
+
+/* Search button */
+button {
+    padding: 13px 20px;
+    background: #263b80;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #4059ae;
+}
+
+/* Result section */
+.result-section {
+    background: white;
+    margin-top: 25px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.result-section h2 {
+    color: #263b80;
+    margin-bottom: 20px;
+}
+
+#result {
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+
+    main {
+        width: 92%;
+    }
+
+    input {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+}
+.suggestion-btn {
+    background-color: #6c63ff;
+    color: white;
+    padding: 10px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.suggestion-btn:hover {
+    background-color: #4b45c6;
+}
+
+.quiz-section {
+    background: white;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+#quizWord {
+    font-size: 24px;
+    font-weight: bold;
+    color: #6c63ff;
+}
+
+.quiz-option {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    background: #eee;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.quiz-option:hover {
+    background: #dcd9ff;
+}
